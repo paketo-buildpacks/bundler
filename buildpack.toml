@@ -47,20 +47,6 @@ api = "0.7"
     version = "2.7.2"
 
   [[metadata.dependencies]]
-    checksum = "sha256:23230747ede68c15b634ab9b62fa71519b81a7afcd1272110e0ef85512f1e65e"
-    cpe = "cpe:2.3:a:bundler:bundler:4.1.2:*:*:*:*:ruby:*:*"
-    id = "bundler"
-    licenses = ["MIT"]
-    name = "bundler"
-    purl = "pkg:generic/bundler@4.1.2?checksum=00d5414102213caaae7b4ab058d4b921a27351ac3b87acdb261817f6dccbb667&download_url=https://rubygems.org/downloads/bundler-4.1.2.gem"
-    source = "https://rubygems.org/downloads/bundler-4.1.2.gem"
-    source-checksum = "sha256:00d5414102213caaae7b4ab058d4b921a27351ac3b87acdb261817f6dccbb667"
-    stacks = ["*"]
-    strip-components = 2
-    uri = "https://artifacts.paketo.io/bundler/bundler-resolute-4.1.2-23230747.tgz"
-    version = "4.1.2"
-
-  [[metadata.dependencies]]
     checksum = "sha256:dde74404630f0366d0302592e367f1e2be501c2dfbc0a85a5fe020d8d1665105"
     cpe = "cpe:2.3:a:bundler:bundler:4.1.3:*:*:*:*:ruby:*:*"
     id = "bundler"
@@ -73,6 +59,20 @@ api = "0.7"
     strip-components = 2
     uri = "https://artifacts.paketo.io/bundler/bundler-resolute-4.1.3-dde74404.tgz"
     version = "4.1.3"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:b45b3ea8915d7553b2e7bfa8b30acd14a7d52e5fd594e4af20f751e4d999cd24"
+    cpe = "cpe:2.3:a:bundler:bundler:4.1.4:*:*:*:*:ruby:*:*"
+    id = "bundler"
+    licenses = ["MIT"]
+    name = "bundler"
+    purl = "pkg:generic/bundler@4.1.4?checksum=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f&download_url=https://rubygems.org/downloads/bundler-4.1.4.gem"
+    source = "https://rubygems.org/downloads/bundler-4.1.4.gem"
+    source-checksum = "sha256:06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f"
+    stacks = ["*"]
+    strip-components = 2
+    uri = "https://artifacts.paketo.io/bundler/bundler-resolute-4.1.4-b45b3ea8.tgz"
+    version = "4.1.4"
 
   [[metadata.dependency-constraints]]
     constraint = "2.*.*"
